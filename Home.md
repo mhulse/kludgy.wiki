@@ -1,1 +1,3 @@
-Welcome to the kludgy wiki!
+## [[Installation]]
+
+## [[History]]
