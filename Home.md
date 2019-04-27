@@ -2,4 +2,6 @@
 
 ## [[Development]]
 
+## [[Limitations]]
+
 ## [[History]]
