@@ -27,6 +27,4 @@ Due to the annoyances of having to depend on other people to keep their code mai
 1. [simple-gps](https://github.com/mhulse/simple-gps)
 1. [internet-shortcut](https://github.com/mhulse/internet-shortcut)
 
-My primary goal in writing a new version of Kludgy was to use as few 3rd party dependencies as possible. The above list is the end result of this endeavor.
-
-More information coming soon!
+My primary goal in writing a new version of Kludgy was to use as few 3rd party dependencies as possible. The above list (and this repo) is the end result of this endeavor.
