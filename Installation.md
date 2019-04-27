@@ -9,4 +9,16 @@ I recommend using [Homebrew](https://brew.sh/):
 $ brew install exiftool imagemagick
 ```
 
-More info coming soon!
+For the end-user wanting a random Google Street View desktop background, I suggest using the CLI version of this repo:
+
+- [mhulse/kludgy-cli](https://github.com/mhulse/kludgy-cli)
+
+Otherwise, if you want to play with the kludgy source code …
+
+## Installation
+
+There are several ways to install this code, choose one:
+
+1. Download it: [`kludgy-master.zip`](https://github.com/mhulse/kludgy/archive/master.zip)
+1. Clone it: `$ git clone https://github.com/mhulse/kludgy.git`
+1. Fork it and clone: `$ git clone git@github.com:<username>/kludgy.git`
