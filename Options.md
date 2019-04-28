@@ -11,20 +11,9 @@ option | description | default
 - `1`: Shows `console.log()` statements, and writes a log file
 - `2`: Same as `1`, but uses placeholder data
 
-When developing, use `2` so you can skip to sections of the code found in the main `index.js`. This allows you to comment out `debug` blocks in order to test that block’s particular functionality; for example:
-
-```js
-async getRandStreetView () {
-
-  const o = this._options;
-
-  // if (o.debug === 2)
-  //   return require('./lib/data/randStreetView');
-```
-
-Now, for `getRandStreetView()`, that block of code will execute, and return real data, whilst other blocks will use placeholder data (as found in `./lib/data`).
-
 ## `directory`
+
+This is where images will be generated. The default location is 
 
 ## `fisheye`
 
