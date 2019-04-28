@@ -1,4 +1,4 @@
-Run this code:
+## Run this code
 
 ```
 $ cd kludgy/
@@ -17,9 +17,13 @@ After a few minutes, these files (name is variable) will be generated in `kludgy
 
 **Note:** In order for this code to set your desktop background, you must be focused on an active desktop; in other words, don’t run this code in full screen mode, and don’t navigate to other desktops/full-screen apps while this code is running (or, more precisely, setting your desktop).
 
+## Options
+
 If you want to adjust options, edit: `kludgy/test/example.js`
 
+See [[Options]] for more info.
 
+## Debugging
 
 When developing, use `2` so you can skip to sections of the code found in the main `index.js`. This allows you to comment out `debug` blocks in order to test that block’s particular functionality; for example:
 
