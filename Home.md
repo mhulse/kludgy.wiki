@@ -8,4 +8,6 @@
 
 ## [[Limitations]]
 
+## [[Desktop pictures]]
+
 ## [[History]]
