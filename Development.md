@@ -18,3 +18,18 @@ After a few minutes, these files (name is variable) will be generated in `kludgy
 **Note:** In order for this code to set your desktop background, you must be focused on an active desktop; in other words, don’t run this code in full screen mode, and don’t navigate to other desktops/full-screen apps while this code is running (or, more precisely, setting your desktop).
 
 If you want to adjust options, edit: `kludgy/test/example.js`
+
+
+
+When developing, use `2` so you can skip to sections of the code found in the main `index.js`. This allows you to comment out `debug` blocks in order to test that block’s particular functionality; for example:
+
+```js
+async getRandStreetView () {
+
+  const o = this._options;
+
+  // if (o.debug === 2)
+  //   return require('./lib/data/randStreetView');
+```
+
+Now, for `getRandStreetView()`, that block of code will execute, and return real data, whilst other blocks will use placeholder data (as found in `./lib/data`).
