@@ -6,7 +6,7 @@ Go here:
 
 Click the “Get Started” button.
 
-Or, visit:
+**OR**, visit:
 
 - [Google Cloud Platform Console](https://console.cloud.google.com/apis/credentials)
 
