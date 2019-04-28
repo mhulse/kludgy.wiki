@@ -1,9 +1,9 @@
-option | description | default
---- | --- | ---
-`debug` | debug output and placeholder data | `0` (off)
-`directory` | location of generated images and sidecar data | `panos/`, at module root
-`fisheye` | if set, a fisheye image will be created | `random`
-`key` | **required**, Google API key | `''` (empty string)
+option | description | values | default
+--- | --- | --- | ---
+`debug` | debug output and placeholder data | number `0`, `1`, `2` | `0` (off)
+`directory` | location of generated images and sidecar data | n/a | `panos/`, at module root
+`fisheye` | if set, a fisheye image will be created | string `both`, `big-sky`, `tiny-planet`, `random` | `random`
+`key` | **required**, Google API key | n/a | `''` (empty string)
 
 ## `debug`
 
