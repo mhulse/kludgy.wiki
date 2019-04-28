@@ -23,9 +23,9 @@ If you want to adjust options, edit: `kludgy/test/example.js`
 
 See [[Options]] for more info.
 
-## Debugging
+### Debugging
 
-When developing, use `2` so you can skip to sections of the code found in the main `index.js`. This allows you to comment out `debug` blocks in order to test that block’s particular functionality; for example:
+When developing, use `debug: 2` so you can skip to sections of the code found in the main `index.js`. This allows you to comment out `debug` blocks in order to test that block’s particular functionality; for example:
 
 ```js
 async getRandStreetView () {
