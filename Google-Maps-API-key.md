@@ -17,5 +17,5 @@ And follow the steps here:
 Once you have a Google Maps API key, duplicate `kludgy/test/key-example.js` and name it as `key.js`, then replace the example key with your newly-created one; for example:
 
 ```js
-module.exports = '<your-new-key>';
+module.exports = '<your-api-key>';
 ```
