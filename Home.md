@@ -6,7 +6,7 @@
 
 ## [[Development]]
 
-## [[Limitations]]
+## [[Limitation]]
 
 ## [[Desktop pictures]]
 
