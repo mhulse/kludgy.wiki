@@ -7,6 +7,25 @@ option | description | default
 
 ## `debug`
 
+- `0`: Debug is turned off.
+- `1`: Shows `console.log()` statements, and writes a log file
+- `2`: Same as `1`, but uses placeholder data
+
+When developing, use `2` so you can skip to sections of the code found in the main `index.js`. This option allows you to comment out `debug` blocks in order to test that block’s particular functionality; for example:
+
+```js
+async getRandStreetView () {
+
+  const o = this._options;
+
+  // if (o.debug === 2)
+  //   return require('./lib/data/randStreetView');
+```
+
+
+
+
+
 ## `directory`
 
 ## `fisheye`
