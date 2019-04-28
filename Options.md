@@ -13,7 +13,11 @@ option | description | default
 
 ## `directory`
 
-This is where images will be generated. The default location is 
+This is where images will be generated. The default location is in the module’s root directory.
+
+A more useful location might be a DropBox directory (so you can share it across machines), or, a directory in `~/Pictures`.
+
+**Related:** [[Desktop pictures]]
 
 ## `fisheye`
 
