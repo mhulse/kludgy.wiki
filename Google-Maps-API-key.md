@@ -19,3 +19,11 @@ Once you have a Google Maps API key, duplicate `kludgy/test/key-example.js` and 
 ```js
 module.exports = '<your-api-key>';
 ```
+
+**OR:**
+
+If you are running the [Kludgy CLI](https://github.com/mhulse/kludgy-cli) (recommended for end-users), pass your key using the `-k` switch:
+
+```bash
+$ kludgy -d="~/Dropbox (Personal)/panos"  -f=both -k="<Google Maps API key>" --debug=1
+```
