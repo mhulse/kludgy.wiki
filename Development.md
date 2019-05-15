@@ -36,4 +36,4 @@ async getRandStreetView () {
   //   return require('./lib/data/randStreetView');
 ```
 
-Now, for `getRandStreetView()`, that block of code will execute, and return real data, whilst other blocks will use placeholder data (as found in `./lib/data`).
+Now, for `getRandStreetView()` in the above code example, that block of code will execute, and return real data, whilst other blocks will use placeholder data (as found in `./lib/data`).
